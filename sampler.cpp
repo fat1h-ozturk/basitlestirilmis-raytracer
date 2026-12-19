@@ -1,4 +1,4 @@
-// Sahibi: Kerem Köken — Izgaralı supersampling ve eşit bütçe dağıtımı
+// Sahibi: Kerem Köken: Izgaralı supersampling ve eşit bütçe dağıtımı
 #include "sampler.h"
 
 #include <algorithm>

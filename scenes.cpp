@@ -1,4 +1,4 @@
-// Sahibi: Yunus Emre Uğraş — Kitap sahnesi (seed=0) ve rastgele eğitim/test sahneleri
+// Sahibi: Yunus Emre Uğraş: Kitap sahnesi (seed=0) ve rastgele eğitim/test sahneleri
 #include "scenes.h"
 
 #include <random>

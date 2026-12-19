@@ -1,4 +1,4 @@
-// Sahibi: Fatih Öztürk — Render çekirdeği (Kitap Bölüm 2–4 + ML ilk geçiş)
+// Sahibi: Fatih Öztürk: Render çekirdeği (Kitap Bölüm 2–4 + ML ilk geçiş)
 #pragma once
 
 #include <cmath>

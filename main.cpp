@@ -1,4 +1,4 @@
-// Sahibi: Kerem Köken — Giriş noktası (gbuffer / render / budget)
+// Sahibi: Kerem Köken: Giriş noktası (gbuffer / render / budget)
 // Derleme: g++ -O2 -std=c++17 main.cpp raytracer.cpp sampler.cpp scenes.cpp -o raytracer
 
 #include "raytracer.h"

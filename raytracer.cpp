@@ -1,4 +1,4 @@
-// Sahibi: Fatih Öztürk — Render çekirdeği (Kitap Bölüm 2–4: kesişim, ışık, gölge, yansıma)
+// Sahibi: Fatih Öztürk: Render çekirdeği (Kitap Bölüm 2–4: kesişim, ışık, gölge, yansıma)
 #include "raytracer.h"
 
 #include <cmath>
